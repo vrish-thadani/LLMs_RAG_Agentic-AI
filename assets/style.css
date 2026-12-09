@@ -22,3 +22,36 @@
 
 #MainMenu {visibility: hidden;}
 footer {visibility: hidden;}
+
+ border-radius: 10px;
+    padding: 1rem 1.15rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #475569 !important;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0F172A !important;
+}
+
+/* Transcript Box */
+.transcript-box {
+    background-color: #FFFFFF;
+    border: 1px solid #94A3B8;
+    border-left: 4px solid #2563EB;
+    border-radius: 8px;
+    padding: 1.1rem 1.35rem;
+    line-height: 1.65;
+    color: #0F172A;
+    font-size: 1rem;
+    margin: 0.75rem 0 1rem 0;
+}
+
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
