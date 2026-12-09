@@ -1,3 +1,9 @@
+<img width="1217" height="746" alt="Screenshot 2026-12-10 at 3 42 42 AM" src="https://github.com/user-attachments/assets/bfa0b5de-6785-452e-89a5-a82f272dff5c" />
+<img width="1223" height="754" alt="Screenshot 2026-12-10 at 3 43 04 AM" src="https://github.com/user-attachments/assets/d64ba7e0-77ed-4b9a-97b9-db6c521c6457" />
+<img width="1214" height="746" alt="Screenshot 2026-12-10 at 3 43 16 AM" src="https://github.com/user-attachments/assets/645f1f08-5370-45fe-a137-0b606b2495b5" />
+<img width="1222" height="744" alt="Screenshot 2026-12-10 at 3 43 24 AM" src="https://github.com/user-attachments/assets/3ddd3406-b924-43d0-80c2-133de7c11aa7" />
+<img width="1221" height="737" alt="Screenshot 2026-12-10 at 3 43 30 AM" src="https://github.com/user-attachments/assets/866a62ee-c307-435e-8265-463a36b43754" />
+<img width="1224" height="349" alt="Screenshot 2026-12-10 at 3 43 38 AM" src="https://github.com/user-attachments/assets/53a0b593-4b74-4e61-bfc8-85f09b49fb7b" />
 # VoiceCare – Speech-to-Text and Sentiment Analysis Platform
 
 **B.Tech Computer Science Project | Case Study No. 137**
